@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InferTesting", "InferTesting.csproj", "{0ADA86A0-1367-6845-7600-9A84FBB2F5EE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0ADA86A0-1367-6845-7600-9A84FBB2F5EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0ADA86A0-1367-6845-7600-9A84FBB2F5EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0ADA86A0-1367-6845-7600-9A84FBB2F5EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0ADA86A0-1367-6845-7600-9A84FBB2F5EE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {58560313-0550-4F40-8DEA-37535B4B3B28}
+	EndGlobalSection
+EndGlobal
